@@ -1,5 +1,9 @@
 Welcome to the ThreeDRNAseq wiki!
 
+## Update: 10/12/2019
+ - Fix the bug in the "Time-series trend".
+ - Improve some parts of the GUI for easy to use.
+
 ## Update: 11/09/2019
  - 3D App now can take Salmon/Kallisto transcript quantification results generated from Galaxy GUI.
  - "voomWeights" has been added to the 3D analysis step. Compared with "voom", it is more robust when the data have variations in sample quality due to, for example, degradation or contamination of specific samples.
