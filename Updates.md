@@ -1,6 +1,13 @@
 <div align="justify">
 
 Welcome to the ThreeDRNAseq wiki!
+-	Due to our server capacity, it may take a while for the web browser to response when multi-users are running the analysis at the same time. Please be patience and only click the button once and wait until one step done.
+-	The App will be disconnected from our server after a hour if there is no mouse action on the web browser.
+-	We have fixed most of the bugs in the 3D RNA-seq App. But disconnection from server may also happen due to unexpected bugs or server maintaince. In such case, please double check your input data format or re-try later.
+-	If you have questions to raise or are experiencing difficulties using the 3D RNA-seq, please use the 3D RNA-seq user group: https://groups.google.com/forum/#!forum/3d-rna-seq-app-user-group.
+-	The 3D RNA-seq App can also be run through RStudio on a local computer. Please go to the Github page for details: https://github.com/wyguo/ThreeDRNAseq.
+
+
 
 ## Update: 10/12/2019
  - Fix the bug in the "Time-series trend" page.
