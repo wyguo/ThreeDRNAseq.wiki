@@ -3,7 +3,7 @@
 Welcome to the ThreeDRNAseq wiki!
 
 ## Update: 10/12/2019
- - Fix the bug in the "Time-series trend".
+ - Fix the bug in the "Time-series trend" page.
  - Improve some parts of the GUI for easy to use.
 
 ## Update: 11/09/2019
