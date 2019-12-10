@@ -13,4 +13,3 @@ Welcome to the ThreeDRNAseq wiki!
  - Expression profile plot panel has been moved from "Functional plot" page to "3D analysis" page under "Step 5: Profile plot".
  - Transcript per gene plot has been moved from "3D analysis" page to "Data pre-processing" page under "Step 1: Filter low expressed transcripts and genes".
  - Other samll changes have been made to improve the widgets. See the App for details.
-<\div>
