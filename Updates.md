@@ -7,7 +7,9 @@ Welcome to the ThreeDRNAseq wiki!
 -	If you have questions to raise or are experiencing difficulties using the 3D RNA-seq, please use the 3D RNA-seq user group: https://groups.google.com/forum/#!forum/3d-rna-seq-app-user-group.
 -	The 3D RNA-seq App can also be run through RStudio on a local computer. Please go to the Github page for details: https://github.com/wyguo/ThreeDRNAseq.
 
-
+## Update: 15/08/2020
+ - Fix bugs due to shiny R package update.
+ - Instead of generating new dataset, a function is added to allow users to directly upload the saved intermediate_data.RData object to the App. 
 
 ## Update: 10/12/2019
  - Fix the bug in the "Time-series trend" page.
